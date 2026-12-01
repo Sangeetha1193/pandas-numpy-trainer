@@ -1,3 +1,5 @@
+# Demo link - 
+https://pandas-numpy-trainer.streamlit.app/
 # pandas-numpy-trainer
 
 Small, checkable pandas/NumPy exercises. Each exercise ships a prompt and a
